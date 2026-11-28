@@ -1,0 +1,3 @@
+#!/bin/bash/
+# Esercizio 2
+echo "hello"
