@@ -2,16 +2,13 @@
 
 ## 📚 Concepts
 File system  
-
 Bash  
-
 Directory navigation  
-
 File and directory management  
-
 Basic terminal commands  
 
 
+  
 
 
 ## 📝 Exercises
