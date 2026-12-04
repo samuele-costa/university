@@ -6,5 +6,8 @@ Build process
 Variables
 
 ## 📝 Exercises
-### Exercises
-Every ".c" file has a small description about what the program consists
+- 1st: Hello world in C
+- 2nd: Sum of int variables
+- 3rd: Subtraction of decimal numbers
+- 4th: 43 times table
+- 5th: Sum and subtraction with decimal numbers
