@@ -1,5 +1,5 @@
 /*
-PSC - Lesson 03 (Laboratory) - Exercise 1
+PSC - Lesson 03 (Laboratory) - Exercise 2
 Description: Compile and run the program that calculates the sum of two integers and prints the result to the screen
 */
 
