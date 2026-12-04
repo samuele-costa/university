@@ -1,3 +1,8 @@
+/*
+PSC - Lesson 03 (Laboratory) - Exercise 4
+Description:  Write a program that prints the multiplication table of 43 to the screen (use * for multiplication)
+*/
+
 #include <stdio.h>
 
 int main(void){
