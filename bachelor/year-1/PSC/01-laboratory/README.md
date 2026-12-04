@@ -1,11 +1,18 @@
 # 01 laboratory - Introduction
 
 ## 📚 Concepts
-File system
-Bash
-Directory navigation
-File and directory management
-Basic terminal commands
+File system  
+
+Bash  
+
+Directory navigation  
+
+File and directory management  
+
+Basic terminal commands  
+
+
+
 
 ## 📝 Exercises
 ### Exercises
