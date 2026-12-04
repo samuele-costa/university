@@ -1,8 +1,8 @@
 # PSC - Lesson 03 (Theory) - Introduction to C
 
 ## 📚 Main concepts
-C programming fundamentals
-Build process
+C programming fundamentals  
+Build process  
 Variables
 
 ## 📝 Exercises
