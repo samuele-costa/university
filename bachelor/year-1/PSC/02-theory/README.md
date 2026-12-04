@@ -1,9 +1,9 @@
 # PSC - Lesson 02 (Theory) - Introduction to C
 
 ## 📚 Main concepts
-Printf
-Variables
-Mathematical operations
+Printf  
+Variables  
+Mathematical operations  
 Synthax
 
 ## 📝 Exercises
