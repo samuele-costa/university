@@ -1,3 +1,8 @@
+/*
+PSC - Lesson 03 (Laboratory) - Exercise 1
+Description: Compile and run the program that calculates the sum of two integers and prints the result to the screen
+*/
+
 #include <stdio.h>
 
 int main(void){
