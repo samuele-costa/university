@@ -8,6 +8,6 @@ Compound assignments
 
 
 ## 📝 Exercises
-More details at the top of every ".c" file.
-All 15 very similar to the ones in lesson 04,
+More details at the top of every ".c" file.  
+All 15 very similar to the ones in lesson 04,  
 didn't have enough time to organize all the 15 exercises in english
