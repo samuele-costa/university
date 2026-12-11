@@ -15,5 +15,5 @@ Exercises, projects and experiments developed during the course.
 | 03 | 07 | Laboratory | Iteration statements |
 | 04 | 08 | Theory | Iteration statements |
 | 04 | 09 | Laboratory | Iteration statements |
-| 04 | 10 | Theory | Conditional statements |
-| 04 | 11 | Laboratory | Conditional statements |
+| 05 | 10 | Theory | Conditional statements |
+| 05 | 11 | Laboratory | Conditional statements |
